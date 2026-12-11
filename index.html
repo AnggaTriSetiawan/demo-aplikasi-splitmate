@@ -21,6 +21,7 @@
     /* Navbar */
     nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: var(--white); border-bottom: 1px solid #E5ECE8; position: sticky; top: 0; z-index: 100; }
     .logo { font-size: 1.4rem; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 8px; }
+    .logo img { height: 36px; width: auto; display: block; }
     .nav-links a { text-decoration: none; color: var(--muted); font-weight: 600; margin-left: 28px; font-size: 0.95rem; }
     .nav-links a:hover { color: var(--primary); }
     .btn-cta { background: var(--primary); color: var(--white) !important; padding: 12px 24px; border-radius: 10px; font-weight: 700; text-decoration: none; display: inline-block; transition: 0.2s; border: none; cursor: pointer; }
@@ -38,7 +39,8 @@
 
     /* Prototype Embed Box */
     .proto-wrapper { background: #1e1e1e; padding: 12px; border-radius: 24px; box-shadow: 0 20px 40px rgba(27, 107, 67, 0.15); border: 1px solid #DCE7E0; }
-    .proto-wrapper iframe { width: 100%; height: 650px; border: none; border-radius: 16px; display: block; }
+    .proto-crop { height: 602px; overflow: hidden; border-radius: 16px; }
+    .proto-crop iframe { width: 100%; height: 650px; border: none; display: block; }
 
     /* Features */
     .features { padding: 80px 8%; background: var(--white); }
@@ -69,7 +71,9 @@
 <body>
 
   <nav>
-    <div class="logo">💸 SplitMate</div>
+    <div class="logo">
+      <img src="Frame%201.png" alt="Logo SplitMate">
+    </div>
     <div class="nav-links">
       <a href="#fitur">Fitur Unggulan</a>
       <a href="#demo">Demo Aplikasi</a>
@@ -89,7 +93,9 @@
     </div>
 
     <div class="proto-wrapper" id="demo">
-      <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" src="https://embed.figma.com/proto/T164RAswEw8Yn7K2kxgMgq/Hasil-Iterasi?node-id=300-2585&p=f&scaling=scale-down&content-scaling=fixed&page-id=300%3A2584&starting-point-node-id=300%3A2585&embed-host=share" allowfullscreen></iframe>
+      <div class="proto-crop">
+        <iframe src="https://embed.figma.com/proto/T164RAswEw8Yn7K2kxgMgq/Hasil-Iterasi?node-id=300-2585&p=f&scaling=scale-down&content-scaling=fixed&page-id=300%3A2584&starting-point-node-id=300%3A2585&embed-host=share" allowfullscreen></iframe>
+      </div>
     </div>
   </section>
 
